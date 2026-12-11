@@ -26,6 +26,9 @@ function adoptHead(source) {
   cleanup.textContent = `
     #main .framer-187vpa3 { display: none !important; visibility: hidden !important; pointer-events: none !important; }
     #main .framer-njERi .framer-1afa7r2 > .framer-1ry1ir1 { position: relative !important; z-index: 1 !important; }
+    #main .framer-JleHB .framer-4njtx0 { overflow: hidden !important; }
+    #main .framer-JleHB .framer-nkhlih { inset: 0 !important; overflow: hidden !important; }
+    #main .framer-JleHB .framer-1rci139 { width: 57% !important; }
   `;
   document.head.append(cleanup);
   return page;
