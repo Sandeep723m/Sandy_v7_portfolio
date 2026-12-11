@@ -1,0 +1,190 @@
+{
+  "site/index.html": {
+    "upstream_sha256": "1fef4e4613a66c95ed0d36c52662c48f4d5fac8b57c410ad0637c1e71a334b01",
+    "local_sha256": "377f25289e35c1feb6c0af36207aa3a461175a70545a2eeeeaf473b0869a0377"
+  },
+  "site/404/index.html": {
+    "upstream_sha256": "0eeaa5a2e2ba2fe556b329594a87ac0b88c005a376c01bd24805ae67f66b1509",
+    "local_sha256": "b381779a2fe62ceab668c5194ddaf852944319819ec484f3da0fcf62cf192324"
+  },
+  "site/about/index.html": {
+    "upstream_sha256": "7e9eb0d84af49d3663375431c9d1d8726644450483bc57a2bfbbd9869debe957",
+    "local_sha256": "8f6a13c17a43fbe929fc90813e805c4bedf405ba47bbf8ca9b40b3e43836e651"
+  },
+  "site/blog/index.html": {
+    "upstream_sha256": "c3b14b62ef096697bfb5d009c607ecd78e64d08ba4bfe1991511e7af0c9f45a0",
+    "local_sha256": "2b1341d28981ccaea7888e5912da55230690b574b3782c3a7d83ea1b9d13dfdb"
+  },
+  "site/blog/a-greener-workspace/index.html": {
+    "upstream_sha256": "9344e561d5eaff81b0177b821c6198bf2b63ce66798ba4580903d00d7e4e299e",
+    "local_sha256": "61e9f347c8861a3d2089d2cd3c0bab9313be095e6f708ce3722a2036dde15720"
+  },
+  "site/blog/beyond-the-screen/index.html": {
+    "upstream_sha256": "3d17feff84c090384fb1466c55e8e2e5f664a6c6344903aa4fe0f644840838c8",
+    "local_sha256": "ef8d58683df149af733c0d2c842959da12e3c19650042db4c3190e1d52aa383d"
+  },
+  "site/blog/everyday-beauty/index.html": {
+    "upstream_sha256": "de7c266d0798e5018543635070e65403af9ecf489cfd11162a0c95d14e63fe1c",
+    "local_sha256": "7e3e2a39f8ac538a6f24ad6993d27ef69ed57bc81e1af1adea6a1da8f778e487"
+  },
+  "site/blog/geometry-builds-trust/index.html": {
+    "upstream_sha256": "731205e67b2882ace551b837c72d117db82854ba13203ad6600d5e37b485ff99",
+    "local_sha256": "14598e51883ae4d6ad8715d88bb49e66e6f3cb1ad0150a77c8f37ebd5aaace40"
+  },
+  "site/blog/ideas-need-silence/index.html": {
+    "upstream_sha256": "d7d29709720854df57a3cadaaf4ab8ac4439a811e307157ee10916401393a70d",
+    "local_sha256": "cc67aede8caf7561108e818cfe3748246cc964756b8cc42e5304550b3ee7db56"
+  },
+  "site/blog/materials-and-memory/index.html": {
+    "upstream_sha256": "64fa9e9c434126fdf8772e31b06c045d098a6788f3f11461db4a40ff3f4c02cd",
+    "local_sha256": "2b55e6312a940f23728113b00e7cec3c8c5fc6bb40512d1f0f84abadc34c390b"
+  },
+  "site/blog/the-creative-desk/index.html": {
+    "upstream_sha256": "9af0a5112292a8ace34943cd6c8e775c0fde8dad5aa90ddb679c9f83ee9fe20d",
+    "local_sha256": "b10f288de87be1850c88b532c142a39e40f4016df76b02f0b64f23ed69a675b6"
+  },
+  "site/blog/the-power-of-focus/index.html": {
+    "upstream_sha256": "785c7027bef325ab8af91246f94c6a1ed51e7f1ef802c81f04fd01deb7b8de1a",
+    "local_sha256": "62562d59803f818741a7da11ef529f9c5fd63f14f148dd399e2b7960ac8d63d6"
+  },
+  "site/case-study/index.html": {
+    "upstream_sha256": "4717d881b411343ea9f69b535fb2f8fa3946dcd65b0d9e27f3710690b2514866",
+    "local_sha256": "d05f48f26533c43b1e9f7e17da66132184dee369ecfc06d6ee9323d09c443543"
+  },
+  "site/case-study/homestead/index.html": {
+    "upstream_sha256": "dc3a5b44ad27e60742135f14630282e9e6a43e14bcdc50ca4fa40189a2c08c4b",
+    "local_sha256": "3c2f96363db9cc377115ce7e887a29cc2e9c0282b2ba96fe699f2a703b03cf95"
+  },
+  "site/case-study/meridian-health/index.html": {
+    "upstream_sha256": "2764ba5938295ed9b681f068bcd803e5d99f21c30bde5e309ac56a44b0fa0ed9",
+    "local_sha256": "de13ae1098b89678d3e0374a3e6fa274f07fb20ef423d4d98527c91ac908d376"
+  },
+  "site/case-study/north-light/index.html": {
+    "upstream_sha256": "a1a7ad92bb8db4aec222ca996fff2e4a6b88b275184d56ad46a43a1a4c767174",
+    "local_sha256": "43445f5f900f81762838de5d95f4ce85953e8a2acbebf038b45ef9aeadd6b147"
+  },
+  "site/case-study/stylebook/index.html": {
+    "upstream_sha256": "a74efde46242f2592ce731bc6d48c6d176605540fd7d5aaf98e47a6834f9ee46",
+    "local_sha256": "5f4ecb71fab20b4c69b33e3711f35ae530a9c98866bc9bb250f180928726b0dc"
+  },
+  "site/contact/index.html": {
+    "upstream_sha256": "c36608ccf8be73c17e7f1454c9f7b672418e8262de37b26159aad63a71b3097d",
+    "local_sha256": "52414d8db93140858d94af6c78e130bb058fc8c7d8f9d21130e3bd1ce2644de4"
+  },
+  "site/play-ground/index.html": {
+    "upstream_sha256": "8cb6327be5d875ed3d089d041af7c6718b05d262d43b54adf3a713958c1d361f",
+    "local_sha256": "146892365eeeabd422a1f429a4f13ada908c4ffb2bc8ae98b8ffab0fea96bbfa"
+  },
+  "site/services/index.html": {
+    "upstream_sha256": "d377f7f50ceed35ca770eac8544b7ef324a9c7b85ae79c6fec9c6b8452408ff9",
+    "local_sha256": "7e07f7524960a2b09ac08a62d820d17d0f10a4172c1240fc2ebc50812f582b33"
+  },
+  "site/__cdn/framerusercontent.com/sites/5m1IdKzbH9qlRGKoqc19kU/2ufnXn9863INeFYpt0atVxEZPDaZH7ezNT0zd2oBPmY.CWDvaeMT.mjs": {
+    "upstream_sha256": "7e44db35a05bbf39799941d3ea881955241eb01b008bbe2ec7aea516974b7eba",
+    "local_sha256": "0c54d7203784bc7c6784448a141a06674f8d43ac6565beab9529aa114b10232d"
+  },
+  "site/__cdn/framerusercontent.com/sites/5m1IdKzbH9qlRGKoqc19kU/BtP3pvF_fYTo_Pg8rSB-HB_aaFqbK-TxzQyB0k7Exy4.D5iHZ_kf.mjs": {
+    "upstream_sha256": "24e97334aa12775f479c073c690c3e37a7373ed50a95c742368366b5aaba954b",
+    "local_sha256": "c4429d14fcc47321ecc57da6eaa1ddf5df4dbe5dfdd90bfa061ba27a673dcb5e"
+  },
+  "site/__cdn/framerusercontent.com/sites/5m1IdKzbH9qlRGKoqc19kU/D8jD2HbSE.Dp1H_Bdm.mjs": {
+    "upstream_sha256": "30cba81f618afd95dd8251601353bf32971eb42d0e3330d7ac60a00dc56fb4bc",
+    "local_sha256": "6936ad0b4b6fcc7d513488f42b61e2c2b77d1032d2c7bf4a51cbfc4cac28afc9"
+  },
+  "site/__cdn/framerusercontent.com/sites/5m1IdKzbH9qlRGKoqc19kU/H8WdmyHet.CqTnq1MD.mjs": {
+    "upstream_sha256": "457ce9c7e3bb4114205e669693ecd3a536c987e93a818931abc6ef362e207c8e",
+    "local_sha256": "dc825244c5f2ed5a9867bd1266e16919ff0027a5393ce86907e60c75b81243ab"
+  },
+  "site/__cdn/framerusercontent.com/sites/5m1IdKzbH9qlRGKoqc19kU/IM9DdPdb9.BvfM-vJB.mjs": {
+    "upstream_sha256": "aaab2e5e6398ed22df76a2fed8303edbdb28dfd5f4a70c82c869064d1646e217",
+    "local_sha256": "d94c66880a2e2c82085846aebf1d19082327c8bf8271f565e7d829aada962781"
+  },
+  "site/__cdn/framerusercontent.com/sites/5m1IdKzbH9qlRGKoqc19kU/Iep6i79Kc.CqYy1dZB.mjs": {
+    "upstream_sha256": "1669119381eeeb998cd2e26db4227f628c6ea75f025a74d1e025e6dffbe4bfb3",
+    "local_sha256": "301626d40d6fbcd7971b6c6b33328abe118c055c9d4c5244f08b6522ea3dd24e"
+  },
+  "site/__cdn/framerusercontent.com/sites/5m1IdKzbH9qlRGKoqc19kU/Iy0vxRObD.GDcizzss.mjs": {
+    "upstream_sha256": "5b33dce9451321b7f32fea546e9942fa854546d22641dff2052acc0440bc33ce",
+    "local_sha256": "0ef78dd4141c8349c9d0ab0c510cbe4a509571a4cb7b892476e998e5e6f7ad4d"
+  },
+  "site/__cdn/framerusercontent.com/sites/5m1IdKzbH9qlRGKoqc19kU/LiVeuocYF.Dha3Wygc.mjs": {
+    "upstream_sha256": "5fe142a3fba476d2f99f3fd3a1718cc4d77923dff0258972885766f7c5d1ab25",
+    "local_sha256": "1e562410a6a736ca221dc208ebeb59b6bc24e532f124564890b472d13eea6d3d"
+  },
+  "site/__cdn/framerusercontent.com/sites/5m1IdKzbH9qlRGKoqc19kU/R28tD7UOw.DfXAGxFB.mjs": {
+    "upstream_sha256": "13c258ac9ea3d10f490a0d7b995d4021f530ba21fbab49c6103e26301f79c087",
+    "local_sha256": "0e57000caa012307d1d5349e100bf0af65ace02ac5fea409697c107fb27bb448"
+  },
+  "site/__cdn/framerusercontent.com/sites/5m1IdKzbH9qlRGKoqc19kU/TI_CAjGBM.8sFgj6Zh.mjs": {
+    "upstream_sha256": "a40affff7554e4729379d494ad04f1e8288767d3ef00684132ac7f9de48a05c5",
+    "local_sha256": "4a3ccfc68ce5ed44a87b52d4f9e21495a2c80dda1035a68cddd00a0aeb4f7727"
+  },
+  "site/__cdn/framerusercontent.com/sites/5m1IdKzbH9qlRGKoqc19kU/WAPL1Eaa1pfAN-Xi7TCd0ajKv5ciap0Og9przQaQNFU.DqAj--su.mjs": {
+    "upstream_sha256": "520fb31e021dee4be77a56950c2424ea9f390567164a9c6b9e1a43a94fe7ee21",
+    "local_sha256": "46dcc2959ce7689c4235e23a7fbe56616840baa034e98c2e625f3ed699445ecc"
+  },
+  "site/__cdn/framerusercontent.com/sites/5m1IdKzbH9qlRGKoqc19kU/a0iFXSebs.gxENB42b.mjs": {
+    "upstream_sha256": "0e087e277fa3405ac579711de3b1b83d7bb6682b4c2a75839621d57f3e96af29",
+    "local_sha256": "4f12498187fa3cb97fc97acf8d3ae88df5c44b84d4deb14d26cc3d3115201fd4"
+  },
+  "site/__cdn/framerusercontent.com/sites/5m1IdKzbH9qlRGKoqc19kU/aYe0kjqToRmK-LC75Q5K_kRvKX6g-gI403EXyAt_Mzk.BdkE11BX.mjs": {
+    "upstream_sha256": "8477a570b420eee16c2a70af9920c8b2c7c59580b112c33e3ede2c414d213d8f",
+    "local_sha256": "f306e86db400c7e7bca050edd145c351aa7d67fdd49d34bc441a9dae1f9ca5c4"
+  },
+  "site/__cdn/framerusercontent.com/sites/5m1IdKzbH9qlRGKoqc19kU/hu3yniggG.CHCTCC0_.mjs": {
+    "upstream_sha256": "3cd27a37bec1822d143292ae6408b743d6dfbbadd1e521e0956fea5736170251",
+    "local_sha256": "b59b376c94fe5cbe60cada50429a46c0bd8ee58adead141c87a88018039687da"
+  },
+  "site/__cdn/framerusercontent.com/sites/5m1IdKzbH9qlRGKoqc19kU/jUfJHCvjJ.DeO0-U-K.mjs": {
+    "upstream_sha256": "a75f3eee6f65c98c0a8601f7cb5d325008e4b2976409fa851fff657a3cde9faf",
+    "local_sha256": "f12571523a9f5448631536a8fbe916d7408494bc533f27e2f3b39e36232027b0"
+  },
+  "site/__cdn/framerusercontent.com/sites/5m1IdKzbH9qlRGKoqc19kU/l4rMLavvz.yxhc7JF_.mjs": {
+    "upstream_sha256": "d38520fadd31da1c3cf63388b015708f65e9958ef292e3cf5b7dcb5fd442d460",
+    "local_sha256": "160db54d3e0bf345743b19d089257fb866cf29490d32ce2165a210811583edcc"
+  },
+  "site/__cdn/framerusercontent.com/sites/5m1IdKzbH9qlRGKoqc19kU/peHYmlERFWlGWYpcopYf-XX3Ubz95DFg1Xat3Ys7Srg.B7gSD-FE.mjs": {
+    "upstream_sha256": "277a271825cc84e0b6a1251a1671db9f241bac755f78f210f6e06e95ad0e6933",
+    "local_sha256": "af03ebd5816a8f56e63b2323cf1f5c05ccf7e4c3990cbdc6923658c6681d8e62"
+  },
+  "site/__cdn/framerusercontent.com/sites/5m1IdKzbH9qlRGKoqc19kU/pvuYIABQb.DLBYnbyK.mjs": {
+    "upstream_sha256": "f24a07dcb256c6c55cbca373f90e508df262be8610bb74424a96f4cbc64022fc",
+    "local_sha256": "53280c38ab1747a2f8c6dbb5be39261a2a8c86de1c1781cee75f16ef9c02771b"
+  },
+  "site/__cdn/framerusercontent.com/sites/5m1IdKzbH9qlRGKoqc19kU/qejcFG4ta.CzaTnFJq.mjs": {
+    "upstream_sha256": "7ac4e8a2a76f4f2eb71a4b2ebb5451d3b3fb32471cb692612f0df0a9fac4927e",
+    "local_sha256": "2835343421b84be9123819d6330ce20a367e6a49386b96237f010fdfd840bc3e"
+  },
+  "site/__cdn/framerusercontent.com/sites/5m1IdKzbH9qlRGKoqc19kU/rhTGDhZWd1nB19TBv5c5i6552VbH9S-D86YvMUa0fKw.zBYgSlgH.mjs": {
+    "upstream_sha256": "5bb40e283b0212d62df2cd14846f9c7a628ab4e6ab70475ea916a97f550271a3",
+    "local_sha256": "9d4804b5fbf7ac8125dc11c91498f59c0c35d24c236f1e2c44f54352a094ee4c"
+  },
+  "site/__cdn/framerusercontent.com/sites/5m1IdKzbH9qlRGKoqc19kU/script_main.DurfHCa0.mjs": {
+    "upstream_sha256": "349ea117c24a6b67891d46ef87a4976660ee6d9e30e5ddc9be7ae12c0903a5ec",
+    "local_sha256": "09aeec8524128270993a3c45a2eae699ac62d8362a80449c159cdc0b79d7cc39"
+  },
+  "site/__cdn/framerusercontent.com/sites/5m1IdKzbH9qlRGKoqc19kU/shared-lib.Cpit-Ffg.mjs": {
+    "upstream_sha256": "ed1f723822312863d5f28d28546a06c9d0a1192d459db49e3670bee362edd205",
+    "local_sha256": "72b854652a11cac4717c5302e8146434986981fcfd3381178aaf553c42b45d95"
+  },
+  "site/__cdn/framerusercontent.com/sites/5m1IdKzbH9qlRGKoqc19kU/toplevel-deps.D70L0blQ.mjs": {
+    "upstream_sha256": "ec8cddb6de831fd7eb41c9553cdef1d12aae12830694aac219391b4a2360349a",
+    "local_sha256": "6d75f923486306dd89921e0f09cccd7637e46ebbc8a4bd8305a36e9cdcd8d3fe"
+  },
+  "site/__cdn/framerusercontent.com/sites/5m1IdKzbH9qlRGKoqc19kU/uvRRBxIOZu0rbLm7IfO2XEhVbFMQzPBkvammWVVXB9U.Be0zoePk.mjs": {
+    "upstream_sha256": "957d8eeb4ec137e5a476498713fceb1f86876c1be316f09fa07b4722aebeb98f",
+    "local_sha256": "d387d3609a42cc868aa07d201db3a239300837be988bad36fc81a6277a2c9499"
+  },
+  "site/__cdn/framerusercontent.com/sites/5m1IdKzbH9qlRGKoqc19kU/y3dCl8MrpsGUxXFT0usJppSLb9FZtIkOlJMYhIP0Rj8.CrB9gVCn.mjs": {
+    "upstream_sha256": "3b18f75de0fda52c6808bd98b587c7d24db79948024167da6b414bd1105ebd32",
+    "local_sha256": "69685151c62306c06a839ad33869e63b9af9f00ee9243bce7f0a9b19f62e9fb2"
+  },
+  "site/__cdn/framerusercontent.com/sites/5m1IdKzbH9qlRGKoqc19kU/yxn02jZEu2KPU0OWrJ_dICyES1QQ6t54ixifn5vD7wc.0PiKnPNY.mjs": {
+    "upstream_sha256": "7ec52845920d0acfa5bee9fc45b1ca469a735e63fdbd0b3af009c4888a76545b",
+    "local_sha256": "45078e40cdd7e810da83a3354b6f9a5a128cd091b31c463ef4ccc6e101d2b3c0"
+  },
+  "site/__cdn/framerusercontent.com/sites/5m1IdKzbH9qlRGKoqc19kU/SitesNotFoundPage.js@1.4.C9MMHO9R.mjs": {
+    "upstream_sha256": "eb0e88e25e1f133486e5993323c27d3ac8f93308eb37570dfa9be65b897fce18",
+    "local_sha256": "ec6349a56541a7e5971560224705a4b6c966f01b5b836a55fa0bfed7e215ce9b"
+  }
+}

@@ -1,0 +1,2 @@
+import{t as e}from"./rolldown-runtime.Bi-D_2cA.mjs";function t(e,t){return{description:`Nudge is a bold, personality-driven portfolio template for product designers who want to stand out. Built for storytelling, not just showcasing.`,favicon:`/__cdn/framerusercontent.com/assets/wjwqrOUY5j7XeCzEQHXDiOX9dE.png`,robots:`max-image-preview:large`,socialImage:`/__cdn/framerusercontent.com/assets/fLhqLc1Zfa1vomoVNhwjalzo.jpg`,title:`Nudge - Premium Portfolio Template`}}function n(){return(n=e((()=>{})))()}export{t as n,n as t};
+//# sourceMappingURL=shared-lib.Cpit-Ffg.mjs.map
