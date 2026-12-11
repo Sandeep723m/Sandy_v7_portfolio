@@ -1,4 +1,4 @@
-import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import React, { createElement, useEffect, useLayoutEffect, useMemo, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import './styles.css';
 
@@ -10,6 +10,38 @@ function routeSnapshot(pathname) {
   return snapshots[key] || snapshots['../site/404/index.html'] || snapshots['../site/index.html'];
 }
 
+const attributeNames = {
+  class: 'className', for: 'htmlFor', tabindex: 'tabIndex', readonly: 'readOnly',
+  crossorigin: 'crossOrigin', fetchpriority: 'fetchPriority', srcset: 'srcSet',
+  colspan: 'colSpan', rowspan: 'rowSpan', maxlength: 'maxLength', cellpadding: 'cellPadding',
+  cellspacing: 'cellSpacing', autocomplete: 'autoComplete', contenteditable: 'contentEditable',
+};
+
+function reactStyle(styleText) {
+  const styleNode = document.createElement('span');
+  styleNode.style.cssText = styleText;
+  return Object.fromEntries(Array.from(styleNode.style, (property) => {
+    const name = property.startsWith('--') ? property : property.replace(/-([a-z])/g, (_, letter) => letter.toUpperCase());
+    return [name, styleNode.style.getPropertyValue(property).trim()];
+  }));
+}
+
+function toReactNode(node, key) {
+  if (node.nodeType === Node.TEXT_NODE) return node.textContent;
+  if (node.nodeType !== Node.ELEMENT_NODE || node.tagName === 'SCRIPT') return null;
+
+  const props = { key };
+  for (const { name, value } of node.attributes) {
+    if (name.toLowerCase().startsWith('on')) continue;
+    props[attributeNames[name.toLowerCase()] || name] = name === 'style' ? reactStyle(value) : value;
+  }
+  const children = Array.from(node.childNodes, (child, index) => toReactNode(child, `${key}.${index}`)).filter((child) => child !== null);
+  if (node.tagName === 'TEXTAREA') props.defaultValue = node.value;
+  if (node.tagName === 'INPUT') props.defaultValue = node.value;
+  if (node.tagName === 'OPTION') props.selected = node.hasAttribute('selected');
+  return createElement(node.localName, props, ...children);
+}
+
 function adoptHead(source) {
   document.querySelectorAll('[data-react-snapshot-head]').forEach((node) => node.remove());
   const parser = new DOMParser();
@@ -17,6 +49,9 @@ function adoptHead(source) {
   document.title = page.title;
   for (const node of page.head.querySelectorAll('meta, link, style')) {
     if (node.matches('meta[charset], meta[name="viewport"]')) continue;
+    // The snapshots include Framer's runtime preload tags. Keep authored styles,
+    // fonts and metadata, but never download or start the Framer renderer.
+    if (node.matches('link[rel="modulepreload"], script')) continue;
     const copy = node.cloneNode(true);
     copy.setAttribute('data-react-snapshot-head', '');
     document.head.append(copy);
@@ -34,40 +69,26 @@ function adoptHead(source) {
   return page;
 }
 
-function runPageScripts(page) {
-  const scripts = [...page.body.querySelectorAll('script')].filter((script) => !script.closest('#main'));
-  scripts.forEach((source) => {
-    const script = document.createElement('script');
-    for (const attr of source.attributes) script.setAttribute(attr.name, attr.value);
-    script.setAttribute('data-react-snapshot-script', '');
-    script.textContent = source.textContent;
-    document.body.append(script);
-  });
-}
+function EditablePage({ source }) {
+  const { rootProps, children } = useMemo(() => {
+    const parsed = new DOMParser().parseFromString(source, 'text/html');
+    const main = parsed.body.querySelector('#main');
+    if (!main) return { rootProps: { id: 'main' }, children: [] };
+    const props = Object.fromEntries(Array.from(main.attributes, ({ name, value }) => [attributeNames[name.toLowerCase()] || name, value]));
+    return { rootProps: props, children: Array.from(main.childNodes, (node, index) => toReactNode(node, `main.${index}`)).filter((node) => node !== null) };
+  }, [source]);
 
-function FramerSnapshot({ source }) {
-  const ref = useRef(null);
   useLayoutEffect(() => {
-    const page = adoptHead(source);
-    const capturedMain = page.body.querySelector('#main');
-    if (!capturedMain || !ref.current) return;
-    for (const attr of capturedMain.attributes) {
-      if (attr.name === 'id' || attr.name === 'class') continue;
-      ref.current.setAttribute(attr.name, attr.value);
-    }
-    ref.current.className = capturedMain.className;
-    ref.current.innerHTML = capturedMain.innerHTML;
-    runPageScripts(page);
+    adoptHead(source);
     return () => {
-      document.querySelectorAll('script[data-react-snapshot-script]').forEach((script) => script.remove());
       document.querySelectorAll('[data-react-snapshot-head]').forEach((node) => node.remove());
     };
   }, [source]);
 
-  return <div id="main" ref={ref} />;
+  return createElement('div', rootProps, ...children);
 }
 
-function App() {
+function PortfolioApp() {
   const [source, setSource] = useState(null);
   useEffect(() => {
     let current = true;
@@ -75,7 +96,7 @@ function App() {
     load().then((page) => { if (current) setSource(page); });
     return () => { current = false; };
   }, []);
-  return source ? <FramerSnapshot source={source} /> : null;
+  return source ? <EditablePage source={source} /> : null;
 }
 
-createRoot(document.getElementById('root')).render(<App />);
+createRoot(document.getElementById('root')).render(<PortfolioApp />);

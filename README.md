@@ -15,8 +15,9 @@ Open the local URL shown in the terminal (usually `http://127.0.0.1:5173/`).
 
 ## Edit
 
-- Page copy and markup: `site/`
-- React route shell: `src/main.jsx`
-- Local images, fonts, and Framer runtime: `site/__cdn/`
+- Page templates and copy: `site/`
+- React page renderer and shared components: `src/main.jsx`
+- Styles and motion: `src/styles.css` and each page's authored styles in `site/`
+- Images and fonts: `site/__cdn/`
 
-The captured source includes third-party media, fonts, and software; check their terms before reusing them.
+Page elements are rendered as React elements. Framer scripts are not loaded or run, so markup, copy, styles, and interactions can be changed in the project source.
