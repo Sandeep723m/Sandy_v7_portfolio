@@ -14,9 +14,9 @@ The local preview now runs through a React app (`src/main.jsx`) with a lazy-load
 
 1. Unzip and open the **Nudge-Folio** folder in VS Code.
 2. In the VS Code terminal, run `npm install`, then `npm run dev` using Node.js 20+.
-3. Open **http://127.0.0.1:4173/**. Stop with Ctrl+C.
+3. Open **http://127.0.0.1:5173/**. Stop with Ctrl+C.
 
-If that port is in use, run `node serve.mjs 4174`. Use the provided server instead of opening HTML through `file://`; nested links and Framer's JavaScript modules need HTTP. Framer uses extensionless routes, and the server preserves that URL shape.
+If that port is in use, Vite will choose the next available port and print its URL in the terminal. Use the dev server instead of opening HTML through `file://`; nested links and Framer's JavaScript modules need HTTP. Framer uses extensionless routes, and Vite serves those routes through the React app.
 
 ## Contents
 
