@@ -23,7 +23,10 @@ function adoptHead(source) {
   }
   const cleanup = document.createElement('style');
   cleanup.setAttribute('data-react-snapshot-head', '');
-  cleanup.textContent = '#main .framer-187vpa3 { display: none !important; visibility: hidden !important; pointer-events: none !important; }';
+  cleanup.textContent = `
+    #main .framer-187vpa3 { display: none !important; visibility: hidden !important; pointer-events: none !important; }
+    #main .framer-njERi .framer-1afa7r2 > .framer-1ry1ir1 { position: relative !important; z-index: 1 !important; }
+  `;
   document.head.append(cleanup);
   return page;
 }
