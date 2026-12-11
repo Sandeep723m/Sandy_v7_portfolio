@@ -1,4 +1,4 @@
-import React, { createElement, useEffect, useLayoutEffect, useMemo, useState } from 'react';
+import React, { createElement, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import './styles.css';
 
@@ -26,16 +26,29 @@ function reactStyle(styleText) {
   }));
 }
 
-function toReactNode(node, key) {
+function toReactNode(node, key, revealIndex = 0) {
   if (node.nodeType === Node.TEXT_NODE) return node.textContent;
   if (node.nodeType !== Node.ELEMENT_NODE || node.tagName === 'SCRIPT') return null;
 
   const props = { key };
+  const inlineStyle = node.getAttribute('style') || '';
+  const shouldReveal = /opacity\s*:\s*0\.001\b/.test(inlineStyle) && /transform\s*:/.test(inlineStyle);
   for (const { name, value } of node.attributes) {
     if (name.toLowerCase().startsWith('on')) continue;
     props[attributeNames[name.toLowerCase()] || name] = name === 'style' ? reactStyle(value) : value;
   }
-  const children = Array.from(node.childNodes, (child, index) => toReactNode(child, `${key}.${index}`)).filter((child) => child !== null);
+  if (shouldReveal) {
+    props['data-motion-reveal'] = '';
+    props.style['--motion-delay'] = `${Math.min(revealIndex * 32, 320)}ms`;
+  }
+  let revealIndexForChildren = 0;
+  const children = Array.from(node.childNodes, (child, index) => {
+    const childStyle = child.nodeType === Node.ELEMENT_NODE ? child.getAttribute('style') || '' : '';
+    const childReveals = /opacity\s*:\s*0\.001\b/.test(childStyle) && /transform\s*:/.test(childStyle);
+    const element = toReactNode(child, `${key}.${index}`, revealIndexForChildren);
+    if (childReveals) revealIndexForChildren += 1;
+    return element;
+  }).filter((child) => child !== null);
   if (node.tagName === 'TEXTAREA') props.defaultValue = node.value;
   if (node.tagName === 'INPUT') props.defaultValue = node.value;
   if (node.tagName === 'OPTION') props.selected = node.hasAttribute('selected');
@@ -70,6 +83,7 @@ function adoptHead(source) {
 }
 
 function EditablePage({ source }) {
+  const pageRef = useRef(null);
   const { rootProps, children } = useMemo(() => {
     const parsed = new DOMParser().parseFromString(source, 'text/html');
     const main = parsed.body.querySelector('#main');
@@ -85,7 +99,25 @@ function EditablePage({ source }) {
     };
   }, [source]);
 
-  return createElement('div', rootProps, ...children);
+  useEffect(() => {
+    const targets = pageRef.current?.querySelectorAll('[data-motion-reveal]');
+    if (!targets?.length) return;
+    if (!('IntersectionObserver' in window)) {
+      targets.forEach((target) => target.setAttribute('data-motion-visible', ''));
+      return;
+    }
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(({ isIntersecting, target }) => {
+        if (!isIntersecting) return;
+        target.setAttribute('data-motion-visible', '');
+        observer.unobserve(target);
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -6% 0px' });
+    targets.forEach((target) => observer.observe(target));
+    return () => observer.disconnect();
+  }, [source]);
+
+  return createElement('div', { ...rootProps, ref: pageRef }, ...children);
 }
 
 function PortfolioApp() {
